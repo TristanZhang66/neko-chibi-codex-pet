@@ -98,6 +98,14 @@ cp -R neko-chibi ~/.codex/pets/
 
 为了让动画更自然，这版没有再用静态图硬做局部变化，而是从视频里按顺序切出 9 段动作，每段抽 8 帧，再统一抠背景、裁切、缩放并拼成 Codex Pet 图集。这样每一帧都来自视频里的完整角色画面，可以保留原视频里的表情、姿势和动作节奏。
 
+当前行为调整：
+
+- `running-left` 行由 `running-right` 行逐帧镜像生成。
+- `failed` 行使用举手头顶红叉的失败动画。
+- `waiting` 和 `running` 行都使用敲电脑动画；这里的 `running` 指 Codex 正在运行任务，不是左右跑步。
+- `idle` 行混入了 `idle`、`waving`、`review` 的画面，形成一个固定的混合待机循环。
+- 真正“每 5 秒随机播放 idle/waving/review 之一”需要 Codex/OpenPets 播放器支持；仅靠 `spritesheet.webp` 只能提供固定行和固定帧序列。
+
 ## 文件说明
 
 `neko-chibi/pet.json`:

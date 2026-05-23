@@ -20,49 +20,49 @@
       "row": 0,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 16111
+      "nontransparent_pixels": 16254
     },
     {
       "state": "idle",
       "row": 0,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 16271
+      "nontransparent_pixels": 16122
     },
     {
       "state": "idle",
       "row": 0,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 16254
+      "nontransparent_pixels": 13160
     },
     {
       "state": "idle",
       "row": 0,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 16180
+      "nontransparent_pixels": 13113
     },
     {
       "state": "idle",
       "row": 0,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 16144
+      "nontransparent_pixels": 13191
     },
     {
       "state": "idle",
       "row": 0,
       "column": 6,
       "used": true,
-      "nontransparent_pixels": 16122
+      "nontransparent_pixels": 15019
     },
     {
       "state": "idle",
       "row": 0,
       "column": 7,
       "used": true,
-      "nontransparent_pixels": 16229
+      "nontransparent_pixels": 15159
     },
     {
       "state": "running-right",
@@ -125,56 +125,56 @@
       "row": 2,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 15128
+      "nontransparent_pixels": 14941
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 15234
+      "nontransparent_pixels": 14603
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 15237
+      "nontransparent_pixels": 15561
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 15264
+      "nontransparent_pixels": 14767
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 15681
+      "nontransparent_pixels": 14688
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 15241
+      "nontransparent_pixels": 14800
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 6,
       "used": true,
-      "nontransparent_pixels": 14829
+      "nontransparent_pixels": 15200
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 7,
       "used": true,
-      "nontransparent_pixels": 14778
+      "nontransparent_pixels": 15087
     },
     {
       "state": "waving",
@@ -293,168 +293,168 @@
       "row": 5,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 15776
+      "nontransparent_pixels": 15339
     },
     {
       "state": "failed",
       "row": 5,
+      "column": 1,
+      "used": true,
+      "nontransparent_pixels": 15169
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 2,
+      "used": true,
+      "nontransparent_pixels": 14715
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 3,
+      "used": true,
+      "nontransparent_pixels": 14482
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 4,
+      "used": true,
+      "nontransparent_pixels": 14600
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 5,
+      "used": true,
+      "nontransparent_pixels": 14557
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 6,
+      "used": true,
+      "nontransparent_pixels": 14511
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 7,
+      "used": true,
+      "nontransparent_pixels": 14730
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "column": 0,
+      "used": true,
+      "nontransparent_pixels": 15776
+    },
+    {
+      "state": "waiting",
+      "row": 6,
       "column": 1,
       "used": true,
       "nontransparent_pixels": 15801
     },
     {
-      "state": "failed",
-      "row": 5,
+      "state": "waiting",
+      "row": 6,
       "column": 2,
       "used": true,
       "nontransparent_pixels": 15716
     },
     {
-      "state": "failed",
-      "row": 5,
+      "state": "waiting",
+      "row": 6,
       "column": 3,
       "used": true,
       "nontransparent_pixels": 15704
     },
     {
-      "state": "failed",
-      "row": 5,
+      "state": "waiting",
+      "row": 6,
       "column": 4,
       "used": true,
       "nontransparent_pixels": 15747
     },
     {
-      "state": "failed",
-      "row": 5,
+      "state": "waiting",
+      "row": 6,
       "column": 5,
       "used": true,
       "nontransparent_pixels": 15719
     },
     {
-      "state": "failed",
-      "row": 5,
+      "state": "waiting",
+      "row": 6,
       "column": 6,
       "used": true,
       "nontransparent_pixels": 15728
     },
     {
-      "state": "failed",
-      "row": 5,
+      "state": "waiting",
+      "row": 6,
       "column": 7,
       "used": true,
       "nontransparent_pixels": 15772
     },
     {
-      "state": "waiting",
-      "row": 6,
-      "column": 0,
-      "used": true,
-      "nontransparent_pixels": 15016
-    },
-    {
-      "state": "waiting",
-      "row": 6,
-      "column": 1,
-      "used": true,
-      "nontransparent_pixels": 14936
-    },
-    {
-      "state": "waiting",
-      "row": 6,
-      "column": 2,
-      "used": true,
-      "nontransparent_pixels": 14929
-    },
-    {
-      "state": "waiting",
-      "row": 6,
-      "column": 3,
-      "used": true,
-      "nontransparent_pixels": 14887
-    },
-    {
-      "state": "waiting",
-      "row": 6,
-      "column": 4,
-      "used": true,
-      "nontransparent_pixels": 14900
-    },
-    {
-      "state": "waiting",
-      "row": 6,
-      "column": 5,
-      "used": true,
-      "nontransparent_pixels": 14903
-    },
-    {
-      "state": "waiting",
-      "row": 6,
-      "column": 6,
-      "used": true,
-      "nontransparent_pixels": 14902
-    },
-    {
-      "state": "waiting",
-      "row": 6,
-      "column": 7,
-      "used": true,
-      "nontransparent_pixels": 14906
-    },
-    {
       "state": "running",
       "row": 7,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 15114
+      "nontransparent_pixels": 15776
     },
     {
       "state": "running",
       "row": 7,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 14987
+      "nontransparent_pixels": 15801
     },
     {
       "state": "running",
       "row": 7,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 15001
+      "nontransparent_pixels": 15716
     },
     {
       "state": "running",
       "row": 7,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 14968
+      "nontransparent_pixels": 15704
     },
     {
       "state": "running",
       "row": 7,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 14958
+      "nontransparent_pixels": 15747
     },
     {
       "state": "running",
       "row": 7,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 14950
+      "nontransparent_pixels": 15719
     },
     {
       "state": "running",
       "row": 7,
       "column": 6,
       "used": true,
-      "nontransparent_pixels": 14884
+      "nontransparent_pixels": 15728
     },
     {
       "state": "running",
       "row": 7,
       "column": 7,
       "used": true,
-      "nontransparent_pixels": 14900
+      "nontransparent_pixels": 15772
     },
     {
       "state": "review",
@@ -512,5 +512,13 @@
       "used": true,
       "nontransparent_pixels": 15097
     }
+  ],
+  "notes": [
+    "running-left row is mirrored from running-right frames",
+    "failed row uses the red-X raised-arms video segment",
+    "waiting and running rows reuse the laptop typing segment",
+    "running row reuses waiting row frames",
+    "idle row is a deterministic mixed loop using idle, waving, and review source frames",
+    "true 5-second random idle selection requires Codex/OpenPets player logic, not only a spritesheet"
   ]
 }
