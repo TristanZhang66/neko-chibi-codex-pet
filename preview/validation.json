@@ -13,504 +13,504 @@
       "row": 0,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 17069
+      "nontransparent_pixels": 17127
     },
     {
       "state": "idle",
       "row": 0,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 17155
+      "nontransparent_pixels": 17222
     },
     {
       "state": "idle",
       "row": 0,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 17256
+      "nontransparent_pixels": 17294
     },
     {
       "state": "idle",
       "row": 0,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 17155
+      "nontransparent_pixels": 17222
     },
     {
       "state": "idle",
       "row": 0,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 17069
+      "nontransparent_pixels": 17127
     },
     {
       "state": "idle",
       "row": 0,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 16748
+      "nontransparent_pixels": 16805
     },
     {
       "state": "idle",
       "row": 0,
       "column": 6,
       "used": true,
-      "nontransparent_pixels": 16662
+      "nontransparent_pixels": 16732
     },
     {
       "state": "idle",
       "row": 0,
       "column": 7,
       "used": true,
-      "nontransparent_pixels": 16748
+      "nontransparent_pixels": 16805
     },
     {
       "state": "running-right",
       "row": 1,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 17303
+      "nontransparent_pixels": 17202
     },
     {
       "state": "running-right",
       "row": 1,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 17296
+      "nontransparent_pixels": 17203
     },
     {
       "state": "running-right",
       "row": 1,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 17288
+      "nontransparent_pixels": 17160
     },
     {
       "state": "running-right",
       "row": 1,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 17296
+      "nontransparent_pixels": 17203
     },
     {
       "state": "running-right",
       "row": 1,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 17303
+      "nontransparent_pixels": 17202
     },
     {
       "state": "running-right",
       "row": 1,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 17309
+      "nontransparent_pixels": 17200
     },
     {
       "state": "running-right",
       "row": 1,
       "column": 6,
       "used": true,
-      "nontransparent_pixels": 17288
+      "nontransparent_pixels": 17220
     },
     {
       "state": "running-right",
       "row": 1,
       "column": 7,
       "used": true,
-      "nontransparent_pixels": 17309
+      "nontransparent_pixels": 17200
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 17272
+      "nontransparent_pixels": 17312
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 17321
+      "nontransparent_pixels": 17331
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 17279
+      "nontransparent_pixels": 17281
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 17321
+      "nontransparent_pixels": 17331
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 17272
+      "nontransparent_pixels": 17312
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 17279
+      "nontransparent_pixels": 17317
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 6,
       "used": true,
-      "nontransparent_pixels": 17235
+      "nontransparent_pixels": 17270
     },
     {
       "state": "running-left",
       "row": 2,
       "column": 7,
       "used": true,
-      "nontransparent_pixels": 17279
+      "nontransparent_pixels": 17317
     },
     {
       "state": "waving",
       "row": 3,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 17525
+      "nontransparent_pixels": 17565
     },
     {
       "state": "waving",
       "row": 3,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 17419
+      "nontransparent_pixels": 17421
     },
     {
       "state": "waving",
       "row": 3,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 17451
+      "nontransparent_pixels": 17443
     },
     {
       "state": "waving",
       "row": 3,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 17419
+      "nontransparent_pixels": 17421
     },
     {
       "state": "waving",
       "row": 3,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 17525
+      "nontransparent_pixels": 17565
     },
     {
       "state": "waving",
       "row": 3,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 17425
+      "nontransparent_pixels": 17414
     },
     {
       "state": "waving",
       "row": 3,
       "column": 6,
       "used": true,
-      "nontransparent_pixels": 17448
+      "nontransparent_pixels": 17465
     },
     {
       "state": "waving",
       "row": 3,
       "column": 7,
       "used": true,
-      "nontransparent_pixels": 17425
+      "nontransparent_pixels": 17414
     },
     {
       "state": "jumping",
       "row": 4,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 16979
+      "nontransparent_pixels": 17081
     },
     {
       "state": "jumping",
       "row": 4,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 16158
+      "nontransparent_pixels": 16256
     },
     {
       "state": "jumping",
       "row": 4,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 14983
+      "nontransparent_pixels": 15083
     },
     {
       "state": "jumping",
       "row": 4,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 14314
+      "nontransparent_pixels": 14413
     },
     {
       "state": "jumping",
       "row": 4,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 14983
+      "nontransparent_pixels": 15083
     },
     {
       "state": "jumping",
       "row": 4,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 16158
+      "nontransparent_pixels": 16256
     },
     {
       "state": "jumping",
       "row": 4,
       "column": 6,
       "used": true,
-      "nontransparent_pixels": 16853
+      "nontransparent_pixels": 16985
     },
     {
       "state": "jumping",
       "row": 4,
       "column": 7,
       "used": true,
-      "nontransparent_pixels": 16941
+      "nontransparent_pixels": 17077
     },
     {
       "state": "failed",
       "row": 5,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 17652
+      "nontransparent_pixels": 17716
     },
     {
       "state": "failed",
       "row": 5,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 17556
+      "nontransparent_pixels": 17608
     },
     {
       "state": "failed",
       "row": 5,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 17652
+      "nontransparent_pixels": 17716
     },
     {
       "state": "failed",
       "row": 5,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 17560
+      "nontransparent_pixels": 17605
     },
     {
       "state": "failed",
       "row": 5,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 17652
+      "nontransparent_pixels": 17716
     },
     {
       "state": "failed",
       "row": 5,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 17556
+      "nontransparent_pixels": 17608
     },
     {
       "state": "failed",
       "row": 5,
       "column": 6,
       "used": true,
-      "nontransparent_pixels": 17652
+      "nontransparent_pixels": 17716
     },
     {
       "state": "failed",
       "row": 5,
       "column": 7,
       "used": true,
-      "nontransparent_pixels": 17560
+      "nontransparent_pixels": 17605
     },
     {
       "state": "waiting",
       "row": 6,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 16414
+      "nontransparent_pixels": 16531
     },
     {
       "state": "waiting",
       "row": 6,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 16390
+      "nontransparent_pixels": 16497
     },
     {
       "state": "waiting",
       "row": 6,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 16378
+      "nontransparent_pixels": 16471
     },
     {
       "state": "waiting",
       "row": 6,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 16390
+      "nontransparent_pixels": 16497
     },
     {
       "state": "waiting",
       "row": 6,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 16414
+      "nontransparent_pixels": 16531
     },
     {
       "state": "waiting",
       "row": 6,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 16375
+      "nontransparent_pixels": 16474
     },
     {
       "state": "waiting",
       "row": 6,
       "column": 6,
       "used": true,
-      "nontransparent_pixels": 16362
+      "nontransparent_pixels": 16455
     },
     {
       "state": "waiting",
       "row": 6,
       "column": 7,
       "used": true,
-      "nontransparent_pixels": 16375
+      "nontransparent_pixels": 16474
     },
     {
       "state": "running",
       "row": 7,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 17246
+      "nontransparent_pixels": 17412
     },
     {
       "state": "running",
       "row": 7,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 17205
+      "nontransparent_pixels": 17392
     },
     {
       "state": "running",
       "row": 7,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 17162
+      "nontransparent_pixels": 17341
     },
     {
       "state": "running",
       "row": 7,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 17205
+      "nontransparent_pixels": 17392
     },
     {
       "state": "running",
       "row": 7,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 17246
+      "nontransparent_pixels": 17412
     },
     {
       "state": "running",
       "row": 7,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 17205
+      "nontransparent_pixels": 17388
     },
     {
       "state": "running",
       "row": 7,
       "column": 6,
       "used": true,
-      "nontransparent_pixels": 17189
+      "nontransparent_pixels": 17375
     },
     {
       "state": "running",
       "row": 7,
       "column": 7,
       "used": true,
-      "nontransparent_pixels": 17205
+      "nontransparent_pixels": 17388
     },
     {
       "state": "review",
       "row": 8,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 17940
+      "nontransparent_pixels": 17931
     },
     {
       "state": "review",
       "row": 8,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 17794
+      "nontransparent_pixels": 17783
     },
     {
       "state": "review",
       "row": 8,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 17836
+      "nontransparent_pixels": 17844
     },
     {
       "state": "review",
       "row": 8,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 17794
+      "nontransparent_pixels": 17783
     },
     {
       "state": "review",
       "row": 8,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 17940
+      "nontransparent_pixels": 17931
     },
     {
       "state": "review",
       "row": 8,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 17805
+      "nontransparent_pixels": 17813
     },
     {
       "state": "review",
       "row": 8,
       "column": 6,
       "used": true,
-      "nontransparent_pixels": 17828
+      "nontransparent_pixels": 17838
     },
     {
       "state": "review",
       "row": 8,
       "column": 7,
       "used": true,
-      "nontransparent_pixels": 17798
+      "nontransparent_pixels": 17814
     }
   ]
 }
