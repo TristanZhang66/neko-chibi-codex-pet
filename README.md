@@ -70,9 +70,9 @@ cp -R neko-chibi ~/.codex/pets/
 
 ## 预览
 
-这版动画由一张 3x3 表情关键帧图驱动，每个 Codex 状态都有 8 帧：
+这版动画由用户提供的视频直接抽帧制作，每个 Codex 状态都有 8 帧：
 
-![Neko Chibi expression keyframes](./preview/expression-keyframes.png)
+![Neko Chibi video timeline](./preview/video-timeline.png)
 
 | State | Preview |
 | --- | --- |
@@ -96,7 +96,7 @@ cp -R neko-chibi ~/.codex/pets/
 - 灰黑色长外套、黑衬衫、斜纹领带
 - 日系 Q 版 3D toy 风格，软萌但有一点臭脸
 
-为了让风格更稳定，动画帧没有逐帧自由重画，而是先生成一张 3x3 表情关键帧图，再把每个完整角色关键帧切出来做 8 帧小动画。每一帧只对整张角色图做轻微平移、缩放、旋转或跳跃，不再单独画眼睛、腮红、汗滴等局部贴片，避免五官和身体分离。
+为了让动画更自然，这版没有再用静态图硬做局部变化，而是从视频里按顺序切出 9 段动作，每段抽 8 帧，再统一抠背景、裁切、缩放并拼成 Codex Pet 图集。这样每一帧都来自视频里的完整角色画面，可以保留原视频里的表情、姿势和动作节奏。
 
 ## 文件说明
 
